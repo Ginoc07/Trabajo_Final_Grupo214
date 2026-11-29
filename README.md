@@ -4,8 +4,6 @@
 
 Integrantes:
 
-Agustina Aguilera
-
 Gino Canevaro
 
 Akier Aguirrezabala
