@@ -8,6 +8,10 @@ Gino Canevaro
 
 Akier Aguirrezabala
 
+## Video
+
+Link del video: https://www.youtube.com/watch?v=NH8s69XLjHc 
+
 ## Índice
 
 - [Sistema de Gestión de Inventario para Cadena de Almacenes](#sistema-de-gestión-de-inventario-para-cadena-de-almacenes)
